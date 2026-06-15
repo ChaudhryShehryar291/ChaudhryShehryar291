@@ -1,16 +1,79 @@
-## Hi there 👋
+# Hi, I'm Chaudhry Shehryar 👋
 
-<!--
-**ChaudhryShehryar291/ChaudhryShehryar291** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## Computer Science Student
 
-Here are some ideas to get you started:
+🎓 Bachelor of Science (Hons) in Computer Science  
+🏫 Middle East College, Oman (Affiliated with Coventry University, UK)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+## Research Interests
+
+- Artificial Intelligence
+- Deep Learning
+- Computer Vision
+- Hyperspectral Imaging
+- Machine Learning
+- Data Science
+
+---
+
+## Final Year Thesis
+
+### Date Palm Tree Health and Species Classification Using Hyperspectral Imaging and Deep Learning
+
+This research focuses on using hyperspectral imaging and deep learning techniques to classify date palm species and identify tree health conditions. The project compares deep learning architectures including CNN and Transformer models for hyperspectral image classification.
+
+#### Technologies Used
+
+- Python
+- TensorFlow
+- Keras
+- Jupyter Notebook
+- NumPy
+- Pandas
+- Matplotlib
+- Scikit-Learn
+
+---
+
+## Technical Skills
+
+### Programming Languages
+- Python
+- Java
+- C#
+- SQL
+
+### AI & Machine Learning
+- Deep Learning
+- Computer Vision
+- Image Classification
+- Data Analysis
+
+### Tools
+- Git
+- GitHub
+- Jupyter Notebook
+- VS Code
+
+---
+
+## Publications
+
+📄 3 IEEE research papers accepted for publication
+
+---
+
+## Featured Project
+
+### Date Palm Hyperspectral Classification
+
+Repository:
+👉 https://github.com/ChaudhryShehryar291/Date-Palm-Hyperspectral-Classification
+
+---
+
+## Contact
+
+📧 Email: Ch.sherry13@gmail.com
